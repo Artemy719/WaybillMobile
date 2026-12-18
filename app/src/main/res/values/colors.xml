@@ -1,0 +1,11 @@
+<resources>
+    <color name="primary">#00695C</color>
+    <color name="primary_dark">#004D40</color>
+    <color name="accent">#FF8F00</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="status_draft">#757575</color>
+    <color name="status_issued">#EF6C00</color>
+    <color name="status_closed">#2E7D32</color>
+    <color name="error">#C62828</color>
+    <color name="card_bg">#F3F7F6</color>
+</resources>

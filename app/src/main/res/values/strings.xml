@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Путевые листы</string>
+    <string name="title_login">Вход диспетчера</string>
+    <string name="title_journal">Журнал путевых листов</string>
+    <string name="title_trip">Путевой лист</string>
+    <string name="title_new_trip">Новый путевой лист</string>
+    <string name="title_close">Возвращение и закрытие</string>
+    <string name="title_directory">Справочники</string>
+
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_search">Поиск по номеру, автомобилю, водителю, маршруту</string>
+    <string name="btn_login">Войти</string>
+
+    <string name="status_all">Все</string>
+    <string name="status_draft">Черновик</string>
+    <string name="status_issued">Выдан</string>
+    <string name="status_closed">Закрыт</string>
+
+    <string name="menu_directory">Справочники</string>
+    <string name="menu_logout">Выход</string>
+    <string name="new_trip">Новый лист</string>
+    <string name="empty_journal">Путевые листы не найдены</string>
+
+    <string name="label_car">Автомобиль</string>
+    <string name="label_driver">Водитель</string>
+    <string name="label_carriage">Вид перевозки</string>
+    <string name="label_message">Вид сообщения</string>
+    <string name="hint_route">Маршрут / задание</string>
+    <string name="hint_start">Начало срока действия</string>
+    <string name="hint_end">Конец срока действия</string>
+    <string name="hint_departure">Выезд с парковки</string>
+    <string name="hint_odo_out">Одометр при выезде, км</string>
+    <string name="hint_fuel_out">Остаток топлива при выезде, л</string>
+    <string name="label_med">Водитель допущен по предрейсовому медосмотру</string>
+    <string name="hint_med_worker">ФИО медработника</string>
+    <string name="btn_save_draft">Сохранить черновик</string>
+
+    <string name="btn_edit">Изменить черновик</string>
+    <string name="btn_issue">Выдать путевой лист</string>
+    <string name="btn_return">Внести возвращение и закрыть</string>
+
+    <string name="hint_return_time">Возвращение на парковку</string>
+    <string name="hint_odo_in">Одометр при возвращении, км</string>
+    <string name="hint_fuel_added">Заправлено за рейс, л</string>
+    <string name="hint_fuel_in">Остаток топлива при возвращении, л</string>
+    <string name="btn_close">Закрыть рейс</string>
+
+    <string name="tab_cars">Автомобили</string>
+    <string name="tab_drivers">Водители</string>
+</resources>
